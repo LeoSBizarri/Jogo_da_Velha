@@ -15,6 +15,10 @@ abas_obj.addEventListener("click", function(event){
     const botao_clicado_nome = event.target.id;
     const botao_clicado = event.target;
 
+    //Desabilitar a linha do <nav> como selecionável
+    if (!event.target.classList.contains("abas")) {
+    return;
+    }
     cores_das_abas(botao_clicado)
 })
 

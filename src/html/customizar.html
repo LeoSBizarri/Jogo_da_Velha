@@ -7,7 +7,7 @@
 
     <link rel="stylesheet" href="../css/reset.css">
     <link rel="stylesheet" href="../css/customizar.css">
-
+    <link rel="stylesheet" href="../css/variaveis.css">
 
 </head>
 <body>
@@ -16,12 +16,27 @@
             <button class="voltar"><a href="../../index.html" >X</a></button>
         </header>
 
-        <div class="" id="aba_cores">
+        <div class="conteudo_aba conteudo_ativo mostruario" id="conteudo_cores">
+            <div class="mostruario_x">
+                <span class="mostruario_letra">X</span>
+                <input type="color" class="escolha_cor" id="escolha_cor_x">
+            </div>
+            <div class="mostruario_o">
+                <span class="mostruario_letra">O</span>
+                <input type="color" class="escolha_cor" id="escolha_cor_o">
+            </div>
+        </div>
+
+        <div class="conteudo_aba" id="conteudo_fontes">
+
+        </div>
+
+        <div class="conteudo_aba" id="conteudo_fundos">
 
         </div>
 
         <nav class="navegacao_abas">
-            <button class="abas" id="cores">Cores</button>
+            <button class="abas selecionado" id="cores">Cores</button>
             <button class="abas" id="fontes">Fontes</button>
             <button class="abas" id="fundos">Fundos</button>
         </nav>

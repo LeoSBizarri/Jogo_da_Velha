@@ -23,9 +23,6 @@ header {
     }
 }
 .voltar {
-    text-decoration: none;
-    outline: none;
-
     display: flex;
     justify-content: center;
     align-items: center;
@@ -35,7 +32,6 @@ header {
 
     font-size: 54px;
     font-weight: bold;
-    color: black;
     
     border-radius: 50%;
     border: 3px solid black;
@@ -67,11 +63,14 @@ main {
 
     border-style: solid;
     //border-bottom-style: none; 
-    border-color: rgba(18, 104, 161, 0.486);
+    border-color: black;
     border-width: 3px;
 
     background-color: rgba(104, 167, 226, 0.966);
     font-size: 40px;
+    box-shadow: 0 4px 8px 2px rgba(0, 0, 0, 0.4);
+
+    cursor: pointer;
 }
 
 .abas:first-child{
@@ -87,7 +86,7 @@ main {
 
 .selecionado{
     background-color: rgba(82, 135, 185, 0.966);
-    border-color: rgba(14, 84, 131, 0.486);
+    border-color: black;
 }
 
 
@@ -127,6 +126,8 @@ main {
         flex-direction: column;
         justify-content: space-evenly;
         align-items: center;
+
+        user-select: none;
     }
 
 }
@@ -144,6 +145,7 @@ main {
     border-radius: 15px;
     border-color: white;
     
+    cursor: pointer;
 }
 
 //aparentemente o navegador coloca um padding automatico no input e não gostei dele
